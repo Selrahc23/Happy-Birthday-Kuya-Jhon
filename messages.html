@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday!</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+  <link rel="stylesheet" href="stylemessages.css" />
+</head>
+
+<body>
+
+  <div id="canvas-container"></div>
+
+  <section class="slider-container">
+    <div class="slider-images">
+      <div class="slider-img" tabindex="0">
+        <img src="9e255e1a-4d88-4b33-8254-c0ca416b7dd2.jpg" alt="1" />
+      
+        <div class="details">
+          <h2>NAME1</h2>
+
+        </div>
+      </div>
+      <div class="slider-img" tabindex="0">
+        <img src="f31c75c0-b243-4e19-9d7c-8b34476cdecf.jpg" alt="2" />
+        
+        <div class="details">
+          <h2>NAME2</h2>
+
+
+        </div>
+      </div>
+      <div class="slider-img" tabindex="0">
+        <img src="0fd44171-3aff-475f-ab6a-a8b3729394c1.jpg" alt="3" />
+      
+        <div class="details">
+          <h2>NAME3</h2>
+
+        </div>
+      </div>
+      <div class="slider-img" tabindex="0">
+        <img src="67c80c37-7b03-4f86-85f9-6f0ec0aec163.jpg" alt="4" />
+        
+        <div class="details">
+          
+
+        </div>
+      </div>
+      <div class="slider-img" tabindex="0">
+        <img src="9b25a60f-66b5-474f-9013-6d525c58c280.jpg" alt="5" />
+        
+        <div class="details">
+          <h2>NAME5</h2>
+
+        </div>
+      </div>
+      <div class="slider-img" tabindex="0">
+        <img src="f564de1f-6f97-4fe9-a870-59d5db520841.jpg" alt="6" />
+        
+        <div class="details">
+          <h2>NAME6</h2>
+
+        </div>
+      </div>
+      <div class="slider-img" tabindex="0">
+        <img src="0c7105d1-da5b-4d4d-b4c7-cc2b1b274877.jpg" alt="7" />
+        
+        <div class="details">
+          <h2>NAME7</h2>
+
+        </div>
+      </div>
+    </div>
+    <div class="gallery-btn-group">
+      <a href="gallery2.html" class="btn">Back</a>
+      <a href="finalmessages.html" class="btn">Next Slide</a>
+    </div>
+  </section>
+
+
+  <script src="js/jQuery.js"></script>
+  <script>
+    jQuery(document).ready(function ($) {
+      $(".slider-img").on("click", function () {
+        $(".slider-img").removeClass("active");
+        $(this).addClass("active");
+      });
+    });
+  </script>
+  <script src="script.js"></script>
+  <script>
+    // When opening this page, make the center slide (4th) active so it appears large first.
+    (function() {
+      const slides = document.querySelectorAll('.slider-img');
+      if (!slides || slides.length === 0) return;
+      // Clear any existing active classes, then set the 4th item (index 3) active if present.
+      slides.forEach(s => s.classList.remove('active'));
+      const centerIndex = Math.min(3, slides.length - 1);
+      slides[centerIndex].classList.add('active');
+      // Optional: ensure center slide is visible (no smooth scroll so layout doesn't jump)
+      slides[centerIndex].scrollIntoView({ block: 'center', inline: 'center', behavior: 'auto' });
+    })();
+  </script>
+</body>
+
+</html>
